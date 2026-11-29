@@ -1,17 +1,20 @@
 {
-  "last_run": "2026-11-28",
+  "last_run": "2026-11-29",
   "used_ids": [
     3,
     4,
+    5,
     7,
     11,
     12,
     14,
+    15,
     17,
     18,
+    19,
     22
   ],
-  "total_solved": 279,
+  "total_solved": 282,
   "history": [
     {
       "date": "2026-08-27",
@@ -2428,6 +2431,32 @@
           "slug": "n-queens",
           "difficulty": "Hard",
           "leetcode_url": "https://leetcode.com/problems/n-queens/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "problems": [
+        {
+          "id": 5,
+          "title": "Merge Two Sorted Lists",
+          "slug": "merge-two-sorted-lists",
+          "difficulty": "Easy",
+          "leetcode_url": "https://leetcode.com/problems/merge-two-sorted-lists/"
+        },
+        {
+          "id": 15,
+          "title": "Longest Palindromic Substring",
+          "slug": "longest-palindromic-substring",
+          "difficulty": "Medium",
+          "leetcode_url": "https://leetcode.com/problems/longest-palindromic-substring/"
+        },
+        {
+          "id": 19,
+          "title": "Median of Two Sorted Arrays",
+          "slug": "median-of-two-sorted-arrays",
+          "difficulty": "Hard",
+          "leetcode_url": "https://leetcode.com/problems/median-of-two-sorted-arrays/"
         }
       ]
     }
